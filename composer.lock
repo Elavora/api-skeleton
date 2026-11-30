@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "elavora/api-framework",
-            "version": "6.2.0",
+            "version": "6.4.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Elavora/api-framework.git",
-                "reference": "d3f956fc7076b3d5e548567800df7710d9246f70"
+                "reference": "fb18fb6319188c729fa4a842059565ec9ef60f36"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Elavora/api-framework/zipball/d3f956fc7076b3d5e548567800df7710d9246f70",
-                "reference": "d3f956fc7076b3d5e548567800df7710d9246f70",
+                "url": "https://api.github.com/repos/Elavora/api-framework/zipball/fb18fb6319188c729fa4a842059565ec9ef60f36",
+                "reference": "fb18fb6319188c729fa4a842059565ec9ef60f36",
                 "shasum": ""
             },
             "require": {
@@ -49,9 +49,9 @@
             "description": "Nucleo HTTP modular do framework Elavora",
             "support": {
                 "issues": "https://github.com/Elavora/api-framework/issues",
-                "source": "https://github.com/Elavora/api-framework/tree/6.2.0"
+                "source": "https://github.com/Elavora/api-framework/tree/6.4.3"
             },
-            "time": "2026-11-19T01:57:07+00:00"
+            "time": "2026-11-24T23:19:50+00:00"
         }
     ],
     "packages-dev": [
